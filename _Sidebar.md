@@ -1,26 +1,32 @@
-### [Home](Home)
+# MistHelper Wiki
 
----
+## Home
 
-**Getting Started**
+- [Home](Home)
+
+## Getting Started
+
 - [Menu Reference](Menu-Reference)
 - [Data Model](Data-Model)
 - [Testing](Testing)
 - [Troubleshooting](Troubleshooting)
 
-**Operations & Features**
+## Operations & Features
+
 - [SSH Command Runner](SSH-Runner)
 - [MSP Support](MSP-Support)
 - [Maps Manager](Maps-Manager)
 - [Performance](Performance)
 - [Address Normalization](Address-Normalization)
 
-**Deployment**
+## Deployment
+
 - [Container Setup](Container-Setup)
 - [SSH Remote Access](SSH-Remote-Access)
 - [Web Portal](Web-Portal)
 
-**Development**
+## Development
+
 - [Development Notes](Development)
 - [History](History)
 - [Support](Support)
