@@ -2,6 +2,14 @@
 
 Welcome to the MistHelper documentation wiki. MistHelper is a production-focused Python application for Juniper Mist Cloud network operations, providing 193 menu-driven operations for data extraction, device management, and firmware upgrades.
 
+## Current Status
+
+- Decomposition wave `193-main-decomposition-wave-2` is complete through Phase 9.
+- Packet capture runtime ownership is now split between:
+  - `src/capture/packet_capture.py` (orchestration)
+  - `src/capture/packet_capture_download.py` (poll/download helpers)
+- Entry-point behavior remains `MistHelper.py` for compatibility while extracted modules own implementation logic.
+
 ## Quick Links
 
 - [Menu Reference](Menu-Reference) - Complete list of all 193 menu operations
