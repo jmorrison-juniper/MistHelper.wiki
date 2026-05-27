@@ -4,10 +4,7 @@ Welcome to the MistHelper documentation wiki. MistHelper is a production-focused
 
 ## Current Status
 
-- Decomposition wave `193-main-decomposition-wave-2` is complete through Phase 9.
-- Packet capture runtime ownership is now split between:
-  - `src/capture/packet_capture.py` (orchestration)
-  - `src/capture/packet_capture_download.py` (poll/download helpers)
+- **Decomposition Wave 2 complete** (all 9 phases). 9 feature-domain packages extracted from `MistHelper.py` into `src/`: `analytics`, `capture`, `export`, `gateway`, `inventory`, `site`, `ssh`, `troubleshooting`, `websocket`.
 - Entry-point behavior remains `MistHelper.py` for compatibility while extracted modules own implementation logic.
 
 ## Quick Links

@@ -10,20 +10,19 @@ Recommended incremental refactor targets (mirrors Agents Guide Section 18):
 
 ## Decomposition Wave 2 Completion (Phases 1-9)
 
-Completed extracted ownership modules now include:
+All 9 phases complete. Feature-domain packages extracted from `MistHelper.py` into `src/`:
 
-- `src/site/site_analytics_configurator.py`
-- `src/site/site_inventory_health_analyzer.py`
-- `src/troubleshooting/marvis_troubleshoot_utils.py`
-- `src/ssh/ssh_runner_manager.py`
-- `src/wan/wan2_migration_manager.py`
-- `src/wan/wan_probe_device_override_manager.py`
-- `src/site/site_config_manager.py`
-- `src/inventory/org_device_inventory_summary.py`
-- `src/gateway/gateway_export_utils.py`
-- `src/websocket/service_ping_manager.py`
-- `src/capture/packet_capture.py`
-- `src/capture/packet_capture_download.py`
+| Package | Key Classes | Menu Ops |
+|---------|-------------|----------|
+| `src/analytics/` | `ZoneConfigurationAnalyzer`, `SiteInventoryHealthAnalyzer`, `SiteAnalyticsConfigurator` | 7, 77-79, 169 |
+| `src/capture/` | `PacketCaptureManager`, `PacketCaptureDownloadManager` | 134-135 |
+| `src/export/` | `SiteExportUtils`, `SiteInsightsExporter` | 60-96 |
+| `src/gateway/` | `GatewayExportUtils`, `GatewayStatsExporter`, `WAN2MigrationManager` | 31-50, 104-111, 149, 167 |
+| `src/inventory/` | `OrgDeviceInventorySummaryCore`, `OrgDeviceInventoryMSPOrchestrator` | 8-9, 13-14 |
+| `src/site/` | `SiteConfigManager` | 171-174 |
+| `src/ssh/` | `EnhancedSSHRunner`, `SSHRunnerManager` | 175-176 |
+| `src/troubleshooting/` | `MarvisTroubleshootUtils` | 124-127, 139 |
+| `src/websocket/` | `WebSocketManager`, `ServicePingManager` | 102-123 |
 
 ## Coding Style Essentials
 
