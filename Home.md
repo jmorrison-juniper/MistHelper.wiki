@@ -1,15 +1,10 @@
 # MistHelper Wiki
 
-Welcome to the MistHelper documentation wiki. MistHelper is a production-focused Python application for Juniper Mist Cloud network operations, providing 193 menu-driven operations for data extraction, device management, and firmware upgrades.
-
-## Current Status
-
-- **Decomposition Wave 2 complete** (all 9 phases). 9 feature-domain packages extracted from `MistHelper.py` into `src/`: `analytics`, `capture`, `export`, `gateway`, `inventory`, `site`, `ssh`, `troubleshooting`, `websocket`.
-- Entry-point behavior remains `MistHelper.py` for compatibility while extracted modules own implementation logic.
+Welcome to the MistHelper documentation wiki. MistHelper is a production-focused Python application for Juniper Mist Cloud network operations, providing 194 menu-driven operations for data extraction, device management, and firmware upgrades.
 
 ## Quick Links
 
-- [Menu Reference](Menu-Reference) - Complete list of all 193 menu operations
+- [Menu Reference](Menu-Reference) - Complete list of all 194 menu operations
 - [Data Model](Data-Model) - CSV, SQLite, and polyglot output details
 - [Testing](Testing) - Systematic test mode and CI pipeline
 - [Troubleshooting](Troubleshooting) - Common issues and solutions
