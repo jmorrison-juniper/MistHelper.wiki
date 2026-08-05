@@ -8,22 +8,6 @@ Recommended incremental refactor targets (mirrors Agents Guide Section 18):
 - Introduce optional structured JSON logging mode (feature flag)
 - Implement `--list-operations` CLI flag (enumerate menu descriptors machine-readably)
 
-## Decomposition Wave 2 Completion (Phases 1-9)
-
-All 9 phases complete. Feature-domain packages extracted from `MistHelper.py` into `src/`:
-
-| Package | Key Classes | Menu Ops |
-|---------|-------------|----------|
-| `src/analytics/` | `ZoneConfigurationAnalyzer`, `SiteInventoryHealthAnalyzer`, `SiteAnalyticsConfigurator` | 7, 77-79, 169 |
-| `src/capture/` | `PacketCaptureManager`, `PacketCaptureDownloadManager` | 134-135 |
-| `src/export/` | `SiteExportUtils`, `SiteInsightsExporter` | 60-96 |
-| `src/gateway/` | `GatewayExportUtils`, `GatewayStatsExporter`, `WAN2MigrationManager` | 31-50, 104-111, 149, 167 |
-| `src/inventory/` | `OrgDeviceInventorySummaryCore`, `OrgDeviceInventoryMSPOrchestrator` | 8-9, 13-14 |
-| `src/site/` | `SiteConfigManager` | 171-174 |
-| `src/ssh/` | `EnhancedSSHRunner`, `SSHRunnerManager` | 175-176 |
-| `src/troubleshooting/` | `MarvisTroubleshootUtils` | 124-127, 139 |
-| `src/websocket/` | `WebSocketManager`, `ServicePingManager` | 102-123 |
-
 ## Coding Style Essentials
 
 - Explicit naming, early validation + early return
@@ -35,16 +19,29 @@ All 9 phases complete. Feature-domain packages extracted from `MistHelper.py` in
 ## Key Classes
 
 | Class | Purpose |
-| --- | --- |
+|-------|---------|
 | `GlobalImportManager` | Adaptive dependency and import system with UV/pip fallback |
 | `WebSocketManager` | Real-time device command execution |
-| `PacketCaptureManager` | Site/org packet capture orchestration |
-| `PacketCaptureDownloadManager` | Poll/download lifecycle for packet capture artifacts |
-| `ServicePingManager` | Extracted service ping orchestration and execution flow |
+| `PacketCaptureManager` | Site and org-level packet captures |
+| `PacketCaptureDownloadManager` | Poll and download lifecycle for packet capture artifacts |
+| `ServicePingManager` | Service ping orchestration and execution flow |
 | `FirmwareManager` | AP, switch, and SSR firmware upgrades |
 | `EnhancedSSHRunner` | SSH command execution framework |
 | `SFPTransceiverDataProcessor` | SFP transceiver data merge operations |
-| `DataExporter` | Dual CSV/SQLite output backend |
+| `DataExporter` | Multi-backend output (CSV/SQLite/ArangoDB/Redis) |
+| `OperationRegistry` | Menu safety classification. The single source of truth. |
+
+## Decomposition Wave 2
+
+All 9 phases are complete. The decomposition moved feature-domain packages out
+of `MistHelper.py` into `src/`. The entrypoint fell from roughly 28,000 lines to
+6,054, and `src/` now holds 123,785 lines across 360 files.
+
+The phase-by-phase table of packages, key classes, and owned menu operations
+lives in the repository README, under **Wave 2 Module Ownership**:
+<https://github.com/jmorrison-juniper/MistHelper/blob/main/README.md>
+
+This page does not repeat that table. One copy cannot drift from itself.
 
 ## Internal Documentation
 
